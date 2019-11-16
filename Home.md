@@ -1,7 +1,5 @@
 Welcome to the SAFR Utilities bot wiki!
 
-Here we will discuss how to help and how to get in contact with the owner!
-
 ***
 
 ### **How to help!**
@@ -16,8 +14,6 @@ You will be expected to understand at least one of the following:
 
 *** 
 
-### **How to get in contact with me!**
+### **What to expect.**
 
-If you would like to contact me for reasons other than aiding in development, please contact me via my email:
-
-havenselph@gmail.com
+Eventually, I will add documentation as to how to use the bot. Although, that is only if the bot goes public. Soon I will create a completely public bot for people to use, but until then, this is all you will see.
