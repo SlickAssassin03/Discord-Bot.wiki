@@ -1,5 +1,3 @@
-***
-# Info
 Welcome to the SAFR Utilities bot wiki!
 
 Here we will discuss how to help and how to get in contact with the owner!
